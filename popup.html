@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>IntelliExt</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <div class="logo">
+      <img src="images/logo_intelliext_dark.png" alt="IntelliExt Logo" class="logo-image">
+      <p class="slogan">AI-Powered YouTube Summaries - free version</p>
+    </div>
+    <div class="version">v1.0</div>
+  </div>
+
+  <div id="main-container">
+    <div id="not-youtube-view" class="view" style="display: none;">
+      <div class="empty-state">
+        <div class="empty-icon">📺</div>
+        <h2 id="not-youtube-title">Not a YouTube Video</h2>
+        <p id="not-youtube-body">Please navigate to a YouTube video page to use this extension.</p>
+      </div>
+    </div>
+
+    <div id="needs-config-view" class="view" style="display: none;">
+      <div class="empty-state">
+        <div class="empty-icon">⚙️</div>
+        <h2 id="needs-config-title">Configuration Required</h2>
+        <p id="needs-config-body">To use IntelliExt, you need to configure your Gemini API Key first.</p>
+        <button id="open-config-button" class="button button-primary">
+          ⚙️ <span id="open-config-text">Open Settings</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="main-view" class="view">
+      <div class="video-info">
+        <div class="video-title" id="video-title">Loading information...</div>
+        <div class="video-meta" id="video-meta"></div>
+      </div>
+
+      <div class="form-group">
+        <label for="summary-type-select" id="summary-type-label">Summary Type</label>
+        <select id="summary-type-select" class="select">
+          <option value="general">General Summary</option>
+          <option value="key_ideas">Key Ideas</option>
+          <option value="bullet_points">Important Points</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="summary-language-select" id="summary-language-label">Language</label>
+        <select id="summary-language-select" class="select">
+          <option value="en">English</option>
+          <option value="es">Español</option>
+        </select>
+      </div>
+
+      <button id="generate-button" class="button button-primary button-large">
+        ✨ <span id="generate-button-text">Generate Summary</span>
+      </button>
+
+      <div id="status-notification" class="status-notification"></div>
+
+      <div id="summary-container" style="display: none;">
+        <div class="summary-header">
+          <h3 id="summary-heading">Summary</h3>
+          <div class="summary-actions">
+            <button id="select-button" class="button button-icon" title="Select text">📝</button>
+            <button id="copy-button" class="button button-icon" title="Copy">📋</button>
+            <button id="read-button" class="button button-icon" title="Read aloud">🔊</button>
+          </div>
+        </div>
+        <div class="summary-meta">
+          <span id="reading-time"></span>
+          <span id="word-count-info"></span>
+        </div>
+        <div id="summary-output" class="summary-content"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <button id="settings-button" class="footer-button" title="Settings">
+      <span>⚙️</span>
+      <span id="settings-button-text">Settings</span>
+    </button>
+    <button id="help-button" class="footer-button" title="Help">
+      <span>❓</span>
+      <span id="help-button-text">Help</span>
+    </button>
+  </div>
+
+  <script src="libs/marked.min.js"></script>
+  <script src="libs/purify.min.js"></script>
+  <script src="config.js"></script>
+  <script src="i18n.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

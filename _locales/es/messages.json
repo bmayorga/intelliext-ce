@@ -1,0 +1,399 @@
+{
+  "extName": {
+    "message": "IntelliExt",
+    "description": "El nombre de la extensión."
+  },
+  "summarizeAction": {
+    "message": "Hacer resumen del video",
+    "description": "La acción para resumir el video."
+  },
+  "summaryTitle": {
+    "message": "Resumen del Video",
+    "description": "Título para la sección de resumen del video."
+  },
+  "summaryTypeLabel": {
+    "message": "Tipo de Resumen:",
+    "description": "Etiqueta para el menú desplegable de tipo de resumen."
+  },
+  "createSummaryButton": {
+    "message": "Crear resumen",
+    "description": "Texto para el botón de crear un resumen."
+  },
+  "copyButton": {
+    "message": "Copiar",
+    "description": "Texto para el botón de copiar."
+  },
+  "readAloudButton": {
+    "message": "Leer",
+    "description": "Texto para el botón de leer en voz alta."
+  },
+  "readingTimePrefix": {
+    "message": "~",
+    "description": "Prefijo para el tiempo de lectura (ej. ~5 min)."
+  },
+  "minutesSuffix": {
+    "message": " min",
+    "description": "Sufijo para el tiempo de lectura (ej. 5 min)."
+  },
+  "settingsTitle": {
+    "message": "Configuración de API Key",
+    "description": "Título para la sección de configuración de la API Key."
+  },
+  "apiKeyPlaceholder": {
+    "message": "Pega tu API Key de Gemini aquí",
+    "description": "Texto de marcador de posición para el campo de entrada de la API Key."
+  },
+  "saveButton": {
+    "message": "Guardar",
+    "description": "Texto para el botón de guardar."
+  },
+  "notYoutubeMessageTitle": {
+    "message": "Esta extensión solo funciona en páginas de videos de YouTube.",
+    "description": "Título del mensaje cuando no se está en una página de video de YouTube."
+  },
+  "notYoutubeMessageBody": {
+    "message": "Por favor, navega a un video de YouTube para usarla.",
+    "description": "Cuerpo del mensaje cuando no se está en una página de video de YouTube."
+  },
+  "tabSummary": {
+    "message": "Resumen",
+    "description": "Texto para la pestaña Resumen."
+  },
+  "tabSettings": {
+    "message": "Configuración",
+    "description": "Texto para la pestaña Configuración."
+  },
+  "summaryTypeGeneral": {
+    "message": "Resumen General",
+    "description": "Opción para el tipo de resumen general."
+  },
+  "summaryTypeKeyIdeas": {
+    "message": "3 Ideas Clave",
+    "description": "Opción para extraer ideas clave."
+  },
+  "summaryTypeBulletPoints": {
+    "message": "Lista de Puntos Importantes",
+    "description": "Opción para listar puntos importantes."
+  },
+  "initialSummaryPrompt": {
+    "message": "Presiona \"Crear resumen\" para empezar.",
+    "description": "Mensaje inicial en el contenedor del resumen."
+  },
+  "generatingSummary": {
+    "message": "<span class='spinner'>⏳</span> Generando resumen, por favor espera...",
+    "description": "Mensaje cuando se está generando el resumen."
+  },
+  "summaryCopied": {
+    "message": "Copiado!",
+    "description": "Mensaje de confirmación después de copiar."
+  },
+  "copyError": {
+    "message": "Error al copiar el resumen.",
+    "description": "Mensaje de error al copiar al portapapeles."
+  },
+  "noSummaryToRead": {
+    "message": "No hay resumen para leer.",
+    "description": "Alerta al intentar leer un resumen vacío."
+  },
+  "apiKeyLoaded": {
+    "message": "API Key cargada. Lista para usar.",
+    "description": "Mensaje de estado cuando la API Key está cargada."
+  },
+  "apiKeyNotConfigured": {
+    "message": "API Key no configurada. Por favor, introduce una.",
+    "description": "Mensaje de estado cuando la API Key no está configurada."
+  },
+  "apiKeySaved": {
+    "message": "API Key guardada con éxito!",
+    "description": "Mensaje de estado cuando la API Key se guarda."
+  },
+  "apiKeyInvalid": {
+    "message": "Por favor, introduce una API Key válida.",
+    "description": "Mensaje de estado cuando la API Key es inválida."
+  },
+  "readButtonPause": {
+    "message": "Pausar",
+    "description": "Texto para el botón de pausar."
+  },
+  "readButtonResume": {
+    "message": "Reanudar",
+    "description": "Texto para el botón de reanudar."
+  },
+  "readButtonRead": {
+    "message": "Leer",
+    "description": "Texto para el botón de leer."
+  },
+  "speechError": {
+    "message": "Error al leer el resumen: ",
+    "description": "Mensaje de error para la síntesis de voz."
+  },
+  "step1Transcript": {
+    "message": "Paso 1: Obteniendo transcripción...",
+    "description": "Mensaje de estado para la recuperación de la transcripción."
+  },
+  "step2Summarizing": {
+    "message": "Paso 2: Enviando a la IA para resumir...",
+    "description": "Mensaje de estado para la creación del resumen por IA."
+  },
+  "errorNoTranscript": {
+    "message": "La transcripción está vacía o no se pudo obtener.",
+    "description": "Mensaje de error cuando la transcripción está vacía."
+  },
+  "errorNoApiKey": {
+    "message": "API Key de Gemini no configurada.",
+    "description": "Mensaje de error cuando falta la API Key."
+  },
+  "errorGeminiApi": {
+    "message": "Error en la API de Gemini: ",
+    "description": "Prefijo para errores de la API de Gemini."
+  },
+  "errorUnexpectedApiResponse": {
+    "message": "La respuesta de la API de Gemini no tiene el formato esperado.",
+    "description": "Mensaje de error para una respuesta inesperada de la API."
+  },
+  "errorTranscriptScript": {
+    "message": "Error en el script de transcripción: ",
+    "description": "Prefijo para errores del script de transcripción."
+  },
+  "errorInjectScript": {
+    "message": "No se pudo inyectar el script de transcripción: ",
+    "description": "Mensaje de error para fallos en la inyección del script."
+  },
+  "errorTranscriptButtonNotFound": {
+    "message": "No se encontró el botón \"Mostrar transcripción\".",
+    "description": "Mensaje de error cuando no se encuentra el botón de transcripción."
+  },
+  "errorTranscriptTextEmpty": {
+    "message": "La transcripción se abrió pero no se pudo extraer el texto. Intenta recargar la página.",
+    "description": "Mensaje de error cuando el texto de la transcripción está vacío."
+  },
+  "errorTranscriptCloseButtonNotFound": {
+    "message": "No se encontró el botón para cerrar la transcripción.",
+    "description": "Mensaje de error cuando no se encuentra el botón para cerrar la transcripción."
+  },
+  "errorTranscriptPageError": {
+    "message": "Error en la página al obtener transcripción: ",
+    "description": "Prefijo para errores de transcripción específicos de la página."
+  },
+  "errorGeminiApiContact": {
+    "message": "Error al contactar la API: ",
+    "description": "Prefijo para errores de contacto de la API."
+  },
+  
+  "errorSummaryProcess": {
+    "message": "Error en el proceso de resumen:",
+    "description": "Prefijo para errores en el proceso de resumen."
+  },
+  "errorPrefix": {
+    "message": "Error: ",
+    "description": "Prefijo general para mensajes de error."
+  },
+  "errorMutationObserverFailed": {
+    "message": "MutationObserver falló. Intentando con sleep más largo.",
+    "description": "Mensaje de advertencia cuando MutationObserver falla."
+  },
+  "processCompleted": {
+    "message": "¡Resumen completado exitosamente!",
+    "description": "Mensaje de éxito cuando el proceso de resumen se completa."
+  },
+  "summaryLanguageLabel": {
+    "message": "Idioma del sumario:",
+    "description": "Etiqueta para el menú desplegable de idioma del sumario."
+  },
+  "languageOptionEnglish": {
+    "message": "Inglés",
+    "description": "Opción para el idioma inglés."
+  },
+  "languageOptionSpanish": {
+    "message": "Español",
+    "description": "Opción para el idioma español."
+  },
+  "languageInstructionEnglish": {
+    "message": "Responde ÚNICAMENTE en inglés.",
+    "description": "Instrucción para Gemini para generar el resumen ÚNICAMENTE en inglés."
+  },
+  "languageInstructionSpanish": {
+    "message": "Responde ÚNICAMENTE en español.",
+    "description": "Instrucción para Gemini para generar el resumen ÚNICAMENTE en español."
+  },
+  "optionsPageTitle": {
+    "message": "Configuración",
+    "description": "Título para la página de opciones."
+  },
+  "apiKeySection": {
+    "message": "🔑 Gemini API Key",
+    "description": "Título para la sección de API Key en opciones."
+  },
+  "apiKeyDescription": {
+    "message": "Necesitas una API Key de Gemini para usar esta extensión. Consíguela en:",
+    "description": "Descripción del requisito de API Key."
+  },
+  "apiKeyInputLabel": {
+    "message": "API Key",
+    "description": "Etiqueta para el campo de entrada de API Key."
+  },
+  "saveConfigButton": {
+    "message": "💾 Guardar Configuración",
+    "description": "Texto del botón para guardar configuración."
+  },
+  "languageAndRegion": {
+    "message": "🌍 Idioma y Región",
+    "description": "Título para la sección de Idioma y Región."
+  },
+  "uiLanguageLabel": {
+    "message": "Idioma de la Interfaz",
+    "description": "Etiqueta para el selector de idioma de UI."
+  },
+  "uiLanguageAuto": {
+    "message": "Automático (detectar del navegador)",
+    "description": "Opción para detección automática del idioma de UI."
+  },
+  "uiLanguageHelp": {
+    "message": "Idioma para los menús y textos de la extensión.",
+    "description": "Texto de ayuda para la configuración de idioma de UI."
+  },
+  "summaryLanguagePreference": {
+    "message": "Idioma Preferido para Resúmenes",
+    "description": "Etiqueta para la preferencia de idioma de resumen."
+  },
+  "summaryLanguageHelp": {
+    "message": "Idioma en el que se generarán los resúmenes por defecto. Puedes cambiarlo en cada resumen.",
+    "description": "Texto de ayuda para la preferencia de idioma de resumen."
+  },
+  "summaryPreferences": {
+    "message": "📝 Preferencias de Resumen",
+    "description": "Título para la sección de Preferencias de Resumen."
+  },
+  "defaultSummaryTypeLabel": {
+    "message": "Tipo de Resumen por Defecto",
+    "description": "Etiqueta para el selector de tipo de resumen por defecto."
+  },
+  "defaultSummaryTypeHelp": {
+    "message": "El tipo de resumen que se seleccionará automáticamente.",
+    "description": "Texto de ayuda para el tipo de resumen por defecto."
+  },
+  "dataManagement": {
+    "message": "💾 Gestión de Datos",
+    "description": "Título para la sección de Gestión de Datos."
+  },
+  "helpAndSupport": {
+    "message": "❓ Ayuda y Soporte",
+    "description": "Título para la sección de Ayuda y Soporte."
+  },
+  "helpQuestion": {
+    "message": "¿Tienes problemas o preguntas?",
+    "description": "Pregunta en la sección de ayuda."
+  },
+  "helpDocumentation": {
+    "message": "Visita nuestra",
+    "description": "Texto antes del enlace de documentación."
+  },
+  "helpDocumentationLink": {
+    "message": "documentación",
+    "description": "Texto del enlace para documentación."
+  },
+  "privacyTitle": {
+    "message": "Privacidad:",
+    "description": "Título para información de privacidad."
+  },
+  "privacyText": {
+    "message": "Todos tus datos se guardan localmente en tu navegador. No enviamos información a ningún servidor externo (excepto las solicitudes a la API de Gemini para generar resúmenes).",
+    "description": "Explicación de política de privacidad."
+  },
+  "historyTitle": {
+    "message": "📊 Historial",
+    "description": "Título para la sección de historial."
+  },
+  "historyComingSoon": {
+    "message": "El historial detallado de resúmenes estará disponible en una próxima versión.",
+    "description": "Mensaje sobre la próxima función de historial."
+  },
+  "settingsSavedSuccess": {
+    "message": "✅ Configuración guardada exitosamente!",
+    "description": "Mensaje de éxito después de guardar configuración."
+  },
+  "popupNotYoutubeTitle": {
+    "message": "No es un Video de YouTube",
+    "description": "Título en popup cuando no está en YouTube."
+  },
+  "popupNotYoutubeBody": {
+    "message": "Por favor navega a una página de video de YouTube para usar esta extensión.",
+    "description": "Texto en popup cuando no está en YouTube."
+  },
+  "popupNeedsConfigTitle": {
+    "message": "Configuración Requerida",
+    "description": "Título en popup cuando se necesita configuración."
+  },
+  "popupNeedsConfigBody": {
+    "message": "Para usar IntelliExt, necesitas configurar tu Gemini API Key primero.",
+    "description": "Texto en popup cuando se necesita configuración."
+  },
+  "popupOpenSettingsButton": {
+    "message": "⚙️ Abrir Configuración",
+    "description": "Texto del botón para abrir configuración desde popup."
+  },
+  "popupSummaryHeading": {
+    "message": "Resumen",
+    "description": "Encabezado para la sección de resumen en popup."
+  },
+  "popupGenerateButton": {
+    "message": "✨ Generar Resumen",
+    "description": "Texto del botón para generar resumen en popup."
+  },
+  "popupViewInPanelButton": {
+    "message": "📖 Ver en Panel",
+    "description": "Texto del botón para abrir panel lateral desde popup."
+  },
+  "popupHistoryButton": {
+    "message": "Historial",
+    "description": "Texto del botón de pie de página para historial."
+  },
+  "popupSettingsButton": {
+    "message": "Configuración",
+    "description": "Texto del botón de pie de página para configuración."
+  },
+  "popupHelpButton": {
+    "message": "Ayuda",
+    "description": "Texto del botón de pie de página para ayuda."
+  },
+  "tooltipSelectText": {
+    "message": "Seleccionar texto",
+    "description": "Tooltip para el botón de seleccionar texto."
+  },
+  "tooltipCopy": {
+    "message": "Copiar",
+    "description": "Tooltip para el botón de copiar."
+  },
+  "tooltipReadAloud": {
+    "message": "Leer en voz alta",
+    "description": "Tooltip para el botón de leer en voz alta."
+  },
+  "textSelectedSuccess": {
+    "message": "✅ Texto seleccionado",
+    "description": "Mensaje de éxito cuando el texto es seleccionado."
+  },
+  "textSelectionError": {
+    "message": "Error al seleccionar el texto",
+    "description": "Mensaje de error cuando falla la selección de texto."
+  },
+  "optionsPageSubtitle": {
+    "message": "Configura tu extensión para generar resúmenes de videos de YouTube",
+    "description": "Subtítulo para el encabezado de la página de opciones."
+  },
+  "apiKeyGetLink": {
+    "message": "Obtener API Key gratis",
+    "description": "Texto del enlace para obtener la API Key de Gemini."
+  },
+  "apiKeyNeedHelp": {
+    "message": "Necesitas una API Key de Google Gemini para usar esta extensión.",
+    "description": "Texto de ayuda explicando el requisito de la API Key."
+  },
+  "saveApiKeyButton": {
+    "message": "💾 Guardar API Key",
+    "description": "Texto del botón para guardar API Key."
+  },
+  "uiLanguageAutoSave": {
+    "message": "Idioma para los menús y textos de la extensión. Se guarda automáticamente.",
+    "description": "Texto de ayuda para la función de guardado automático de idioma de UI."
+  }
+}

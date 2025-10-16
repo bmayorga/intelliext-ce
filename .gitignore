@@ -1,0 +1,32 @@
+# Archivos y directorios comunes a ignorar en proyectos de extensiones de Chrome / JavaScript
+
+# Dependencias de Node.js (si se usan)
+node_modules/
+
+# Archivos de log
+*.log
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de configuración local (si se usan)
+.env
+.env.*
+
+# Paquetes de extensión (si se generan)
+*.zip
+*.crx
+
+# Directorios de compilación/salida (si se usan)
+build/
+dist/
+
+# Archivos de caché
+.cache/
+.vscode/
+
+sample_ext/

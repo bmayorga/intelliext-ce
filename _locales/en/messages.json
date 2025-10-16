@@ -1,0 +1,399 @@
+{
+  "extName": {
+    "message": "IntelliExt",
+    "description": "The name of the extension."
+  },
+  "summarizeAction": {
+    "message": "Summarize Video",
+    "description": "The action to summarize the video."
+  },
+  "summaryTitle": {
+    "message": "Video Summary",
+    "description": "Title for the video summary section."
+  },
+  "summaryTypeLabel": {
+    "message": "Summary Type:",
+    "description": "Label for the summary type dropdown."
+  },
+  "createSummaryButton": {
+    "message": "Create Summary",
+    "description": "Text for the button to create a summary."
+  },
+  "copyButton": {
+    "message": "Copy",
+    "description": "Text for the copy button."
+  },
+  "readAloudButton": {
+    "message": "Read Aloud",
+    "description": "Text for the read aloud button."
+  },
+  "readingTimePrefix": {
+    "message": "~",
+    "description": "Prefix for reading time (e.g., ~5 min)."
+  },
+  "minutesSuffix": {
+    "message": " min",
+    "description": "Suffix for reading time (e.g., 5 min)."
+  },
+  "settingsTitle": {
+    "message": "API Key Settings",
+    "description": "Title for the API Key settings section."
+  },
+  "apiKeyPlaceholder": {
+    "message": "Paste your Gemini API Key here",
+    "description": "Placeholder text for the API Key input field."
+  },
+  "saveButton": {
+    "message": "Save",
+    "description": "Text for the save button."
+  },
+  "notYoutubeMessageTitle": {
+    "message": "This extension only works on YouTube video pages.",
+    "description": "Message title when not on a YouTube video page."
+  },
+  "notYoutubeMessageBody": {
+    "message": "Please navigate to a YouTube video to use it.",
+    "description": "Message body when not on a YouTube video page."
+  },
+  "tabSummary": {
+    "message": "Summary",
+    "description": "Text for the Summary tab."
+  },
+  "tabSettings": {
+    "message": "Settings",
+    "description": "Text for the Settings tab."
+  },
+  "summaryTypeGeneral": {
+    "message": "General Summary",
+    "description": "Option for general summary type."
+  },
+  "summaryTypeKeyIdeas": {
+    "message": "3 Key Ideas",
+    "description": "Option for extracting key ideas."
+  },
+  "summaryTypeBulletPoints": {
+    "message": "List of Important Points",
+    "description": "Option for listing important points."
+  },
+  "initialSummaryPrompt": {
+    "message": "Press \"Create Summary\" to start.",
+    "description": "Initial prompt in summary container."
+  },
+  "generatingSummary": {
+    "message": "<span class='spinner'>⏳</span> Generating summary, please wait...",
+    "description": "Message when summary is being generated."
+  },
+  "summaryCopied": {
+    "message": "Copied!",
+    "description": "Confirmation message after copying."
+  },
+  "copyError": {
+    "message": "Error copying summary.",
+    "description": "Error message for copy to clipboard."
+  },
+  "noSummaryToRead": {
+    "message": "No summary to read.",
+    "description": "Alert when trying to read an empty summary."
+  },
+  "apiKeyLoaded": {
+    "message": "API Key loaded. Ready to use.",
+    "description": "Status message when API Key is loaded."
+  },
+  "apiKeyNotConfigured": {
+    "message": "API Key not configured. Please enter one.",
+    "description": "Status message when API Key is not configured."
+  },
+  "apiKeySaved": {
+    "message": "API Key saved successfully!",
+    "description": "Status message when API Key is saved."
+  },
+  "apiKeyInvalid": {
+    "message": "Please enter a valid API Key.",
+    "description": "Status message when API Key is invalid."
+  },
+  "readButtonPause": {
+    "message": "Pause",
+    "description": "Text for the pause button."
+  },
+  "readButtonResume": {
+    "message": "Resume",
+    "description": "Text for the resume button."
+  },
+  "readButtonRead": {
+    "message": "Read",
+    "description": "Text for the read button."
+  },
+  "speechError": {
+    "message": "Error reading summary: ",
+    "description": "Error message for speech synthesis."
+  },
+  "step1Transcript": {
+    "message": "Step 1: Getting transcript...",
+    "description": "Status message for transcript retrieval."
+  },
+  "step2Summarizing": {
+    "message": "Step 2: Sending to AI for summary...",
+    "description": "Status message for AI summarization."
+  },
+  "errorNoTranscript": {
+    "message": "Transcript is empty or could not be obtained.",
+    "description": "Error message when transcript is empty."
+  },
+  "errorNoApiKey": {
+    "message": "Gemini API Key not configured.",
+    "description": "Error message when API Key is missing."
+  },
+  "errorGeminiApi": {
+    "message": "Gemini API Error: ",
+    "description": "Prefix for Gemini API errors."
+  },
+  "errorUnexpectedApiResponse": {
+    "message": "Gemini API response is not in the expected format.",
+    "description": "Error message for unexpected API response."
+  },
+  "errorTranscriptScript": {
+    "message": "Transcript script error: ",
+    "description": "Prefix for errors from transcript script."
+  },
+  "errorInjectScript": {
+    "message": "Could not inject transcript script: ",
+    "description": "Error message for script injection failure."
+  },
+  "errorTranscriptButtonNotFound": {
+    "message": "Could not find \"Show transcript\" button.",
+    "description": "Error message when transcript button is not found."
+  },
+  "errorTranscriptTextEmpty": {
+    "message": "Transcript opened but text could not be extracted. Try reloading the page.",
+    "description": "Error message when transcript text is empty."
+  },
+  "errorTranscriptCloseButtonNotFound": {
+    "message": "Could not find transcript close button.",
+    "description": "Error message when transcript close button is not found."
+  },
+  "errorTranscriptPageError": {
+    "message": "Page error getting transcript: ",
+    "description": "Prefix for page-specific transcript errors."
+  },
+  "errorGeminiApiContact": {
+    "message": "Error contacting API: ",
+    "description": "Prefix for API contact errors."
+  },
+
+  "errorSummaryProcess": {
+    "message": "Error in summary process:",
+    "description": "Prefix for errors in the summary generation process."
+  },
+  "errorPrefix": {
+    "message": "Error: ",
+    "description": "General prefix for error messages."
+  },
+  "errorMutationObserverFailed": {
+    "message": "MutationObserver failed. Trying with longer sleep.",
+    "description": "Warning message when MutationObserver fails."
+  },
+  "processCompleted": {
+    "message": "Summary completed successfully!",
+    "description": "Success message when summary process is completed."
+  },
+  "summaryLanguageLabel": {
+    "message": "Summary Language:",
+    "description": "Label for the summary language dropdown."
+  },
+  "languageOptionEnglish": {
+    "message": "English",
+    "description": "Option for English language."
+  },
+  "languageOptionSpanish": {
+    "message": "Spanish",
+    "description": "Option for Spanish language."
+  },
+  "languageInstructionEnglish": {
+    "message": "Respond ONLY in English.",
+    "description": "Instruction for Gemini to generate summary ONLY in English."
+  },
+  "languageInstructionSpanish": {
+    "message": "Responde ÚNICAMENTE en español.",
+    "description": "Instruction for Gemini to generate summary ONLY in Spanish."
+  },
+  "optionsPageTitle": {
+    "message": "Settings",
+    "description": "Title for the options page."
+  },
+  "apiKeySection": {
+    "message": "🔑 Gemini API Key",
+    "description": "Title for API Key section in options."
+  },
+  "apiKeyDescription": {
+    "message": "You need a Gemini API Key to use this extension. Get yours at:",
+    "description": "Description for API Key requirement."
+  },
+  "apiKeyInputLabel": {
+    "message": "API Key",
+    "description": "Label for API Key input field."
+  },
+  "saveConfigButton": {
+    "message": "💾 Save Settings",
+    "description": "Button text to save configuration."
+  },
+  "languageAndRegion": {
+    "message": "🌍 Language & Region",
+    "description": "Title for Language and Region section."
+  },
+  "uiLanguageLabel": {
+    "message": "Interface Language",
+    "description": "Label for UI language selector."
+  },
+  "uiLanguageAuto": {
+    "message": "Automatic (detect from browser)",
+    "description": "Option for automatic UI language detection."
+  },
+  "uiLanguageHelp": {
+    "message": "Language for menus and extension texts.",
+    "description": "Help text for UI language setting."
+  },
+  "summaryLanguagePreference": {
+    "message": "Preferred Language for Summaries",
+    "description": "Label for summary language preference."
+  },
+  "summaryLanguageHelp": {
+    "message": "Language in which summaries will be generated by default. You can change it for each summary.",
+    "description": "Help text for summary language preference."
+  },
+  "summaryPreferences": {
+    "message": "📝 Summary Preferences",
+    "description": "Title for Summary Preferences section."
+  },
+  "defaultSummaryTypeLabel": {
+    "message": "Default Summary Type",
+    "description": "Label for default summary type selector."
+  },
+  "defaultSummaryTypeHelp": {
+    "message": "The summary type that will be automatically selected.",
+    "description": "Help text for default summary type."
+  },
+  "dataManagement": {
+    "message": "💾 Data Management",
+    "description": "Title for Data Management section."
+  },
+  "helpAndSupport": {
+    "message": "❓ Help & Support",
+    "description": "Title for Help and Support section."
+  },
+  "helpQuestion": {
+    "message": "Have problems or questions?",
+    "description": "Question in help section."
+  },
+  "helpDocumentation": {
+    "message": "Visit our",
+    "description": "Text before documentation link."
+  },
+  "helpDocumentationLink": {
+    "message": "documentation",
+    "description": "Link text for documentation."
+  },
+  "privacyTitle": {
+    "message": "Privacy:",
+    "description": "Title for privacy information."
+  },
+  "privacyText": {
+    "message": "All your data is saved locally in your browser. We don't send information to any external server (except requests to Gemini API to generate summaries).",
+    "description": "Privacy policy explanation."
+  },
+  "historyTitle": {
+    "message": "📊 History",
+    "description": "Title for history section."
+  },
+  "historyComingSoon": {
+    "message": "Detailed summary history will be available in an upcoming version.",
+    "description": "Message about upcoming history feature."
+  },
+  "settingsSavedSuccess": {
+    "message": "✅ Settings saved successfully!",
+    "description": "Success message after saving settings."
+  },
+  "popupNotYoutubeTitle": {
+    "message": "Not a YouTube Video",
+    "description": "Title in popup when not on YouTube."
+  },
+  "popupNotYoutubeBody": {
+    "message": "Please navigate to a YouTube video page to use this extension.",
+    "description": "Body text in popup when not on YouTube."
+  },
+  "popupNeedsConfigTitle": {
+    "message": "Configuration Required",
+    "description": "Title in popup when configuration is needed."
+  },
+  "popupNeedsConfigBody": {
+    "message": "To use IntelliExt, you need to configure your Gemini API Key first.",
+    "description": "Body text in popup when configuration is needed."
+  },
+  "popupOpenSettingsButton": {
+    "message": "⚙️ Open Settings",
+    "description": "Button text to open settings from popup."
+  },
+  "popupSummaryHeading": {
+    "message": "Summary",
+    "description": "Heading for summary section in popup."
+  },
+  "popupGenerateButton": {
+    "message": "✨ Generate Summary",
+    "description": "Button text to generate summary in popup."
+  },
+  "popupViewInPanelButton": {
+    "message": "📖 View in Panel",
+    "description": "Button text to open side panel from popup."
+  },
+  "popupHistoryButton": {
+    "message": "History",
+    "description": "Footer button text for history."
+  },
+  "popupSettingsButton": {
+    "message": "Settings",
+    "description": "Footer button text for settings."
+  },
+  "popupHelpButton": {
+    "message": "Help",
+    "description": "Footer button text for help."
+  },
+  "tooltipSelectText": {
+    "message": "Select text",
+    "description": "Tooltip for select text button."
+  },
+  "tooltipCopy": {
+    "message": "Copy",
+    "description": "Tooltip for copy button."
+  },
+  "tooltipReadAloud": {
+    "message": "Read aloud",
+    "description": "Tooltip for read aloud button."
+  },
+  "textSelectedSuccess": {
+    "message": "✅ Text selected",
+    "description": "Success message when text is selected."
+  },
+  "textSelectionError": {
+    "message": "Error selecting text",
+    "description": "Error message when text selection fails."
+  },
+  "optionsPageSubtitle": {
+    "message": "Configure your extension to generate YouTube video summaries",
+    "description": "Subtitle for options page header."
+  },
+  "apiKeyGetLink": {
+    "message": "Get free API Key",
+    "description": "Link text to get Gemini API Key."
+  },
+  "apiKeyNeedHelp": {
+    "message": "You need a Google Gemini API Key to use this extension.",
+    "description": "Help text explaining API Key requirement."
+  },
+  "saveApiKeyButton": {
+    "message": "💾 Save API Key",
+    "description": "Button text to save API Key."
+  },
+  "uiLanguageAutoSave": {
+    "message": "Language for menus and extension texts. Saves automatically.",
+    "description": "Help text for UI language auto-save feature."
+  }
+}
